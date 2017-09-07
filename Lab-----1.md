@@ -1,5 +1,5 @@
 # LAB - 1
-##Web Page That displays items by different categories.
+## Web Page That displays items by different categories.
 
 ## Home Page
 ![](https://github.com/PallayVenkatesh/WEB_5590/blob/master/LAB%20-%201/Documentation/mob.PNG)
